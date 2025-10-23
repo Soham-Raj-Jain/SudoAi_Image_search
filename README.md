@@ -121,10 +121,3 @@ This simple notebook shows how **image–text embeddings** can be used for:
 * content retrieval
 
 It’s an accessible starting point for experimenting with **multimodal AI** in Python — all with free Colab tools and open models.
-
-```
-
----
-
-This version clearly lists **tools**, **purpose**, **workflow**, **setup steps**, and an **example output**, making it perfect for direct README usage in GitHub or Colab.
-```
